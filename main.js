@@ -81,15 +81,15 @@
 
 // 7. Uch xonali son berilgan. Jumlani rostlikka tekshiring: 'Ushbu sonning barcha raqamlari har xil'
 
-// let yuzlar = 3;
-// let onlar = 4;
-// let birlar = 5;
+ let yuzlar = 3;
+ let onlar = 4;
+ let birlar = 5;
 
-// if (yuzlar === onlar || onlar === birlar || yuzlar === birlar) {
-//   console.log(false);
-// } else {
-//   console.log(true);
-// }
+ if (yuzlar === onlar || onlar === birlar || yuzlar === birlar) {
+   console.log(false);
+ } else {
+   console.log(true);
+ }
 
 // >======================================================
 
